@@ -1,0 +1,6 @@
+interface:
+  display_name: "Receptor Analysis"
+  short_description: "Prepare, filter, and model receptor sequences"
+  default_prompt: "Use $receptor-analysis to prepare an Identify workflow and filter receptor CDS, proteins, and pseudogenes."
+policy:
+  allow_implicit_invocation: true

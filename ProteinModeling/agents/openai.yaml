@@ -1,0 +1,4 @@
+interface:
+  display_name: "ProteinModeling"
+  short_description: "AlphaFold3/ESMFold2 modeling and 5290 CPU-only MSA"
+  default_prompt: "Use $proteinmodeling to model the proteins in my FASTA file."
